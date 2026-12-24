@@ -316,7 +316,7 @@ function App() {
       {/* NAVBAR */}
       <nav className="navbar">
         <h2 className="logo">
-          PANDIYAN STORES PAYALUGA DAA <span>.</span>
+          ELECTRONICS GADGETS <span>.</span>
         </h2>
 
         <div className="nav-links">
@@ -1161,10 +1161,10 @@ function App() {
 
       {/* FOOTER */}
       <footer id="footer">
-        <h2>PANDIYAN STORES PAYALUGA DAA <span>.</span></h2>
+        <h2>ELECTRONICS GADGETS <span>.</span></h2>
         <p>Technology that makes life better.</p>
         <p className="copyright">
-          © 2026 PANDIYAN STORES PAYALUGA DAA. All rights reserved.
+          © 2026 ELECTRONICS GADGETS. All rights reserved.
         </p>
       </footer>
 
